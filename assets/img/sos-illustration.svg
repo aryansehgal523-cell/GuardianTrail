@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" role="img" aria-label="SOS alert illustration">
+  <rect width="360" height="160" rx="16" fill="#0b1224"/>
+  <g transform="translate(40,40)">
+    <circle cx="40" cy="40" r="12" fill="#ff6b6b">
+      <animate attributeName="r" values="12;18;12" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="70" y="46" fill="#e6ecff" font-family="Inter, Arial" font-size="22" font-weight="700">SOS Dispatched</text>
+  </g>
+</svg>

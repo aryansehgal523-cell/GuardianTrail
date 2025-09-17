@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guardian Trail — Tourist App</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+</head>
+<body class="theme-dark">
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="./"><span class="logo">🛡️</span> Guardian Trail</a>
+    <nav>
+      <a href="index.html#features">Features</a>
+      <a href="id.html">Digital ID</a>
+      <a class="active" href="app.html">Tourist App</a>
+      <a href="dashboard.html">Dashboard</a>
+      <select id="langSelect" aria-label="Language"></select>
+    </nav>
+  </div>
+</header>
+
+<main class="app-layout">
+  <aside class="app-sidebar">
+    <div class="panel">
+      <h3>Your Safety</h3>
+      <img src="assets/img/sos-illustration.svg" alt="SOS alert visual" class="illus" style="margin-bottom:8px;"/>
+      <div class="safety-score"><span id="score">—</span>/100</div>
+      <button id="btnSOS" class="btn btn-danger">Panic SOS</button>
+      <label class="toggle">
+        <input type="checkbox" id="optTrack"> <span>Opt-in Family Tracking</span>
+      </label>
+    </div>
+    <div class="panel">
+      <h3>Advisories</h3>
+      <ul id="advisories" class="list"></ul>
+    </div>
+    <div class="panel">
+      <h3>Report Safety Pin</h3>
+      <button id="btnReport" class="btn btn-primary">Drop Pin (Unsafe)</button>
+    </div>
+  </aside>
+  <section class="app-map">
+    <div id="map" class="map"></div>
+    <div class="map-controls">
+      <button id="btnSimRoute" class="chip">Simulate Route</button>
+      <button id="btnHeat" class="chip">Toggle Heat</button>
+      <button id="btnClusters" class="chip">Toggle Clusters</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container subfooter">
+    <span>© <span id="year"></span> Guardian Trail</span>
+    <span>Live location shared during SOS</span>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

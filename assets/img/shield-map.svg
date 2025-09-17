@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Shield over smart map">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#6ae1ff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="320" height="220" rx="16" fill="url(#g1)"/>
+  <g stroke="#7fb7ff" stroke-opacity=".35">
+    <path d="M16 60h288M16 100h288M16 140h288M16 180h288"/>
+    <path d="M60 16v188M120 16v188M180 16v188M240 16v188"/>
+  </g>
+  <g transform="translate(192 48)">
+    <path d="M54 0l54 16v44c0 40-26 62-54 76-28-14-54-36-54-76V16z" fill="#0d1430" stroke="#6ae1ff" stroke-opacity=".6"/>
+    <path d="M54 28a22 22 0 1022 22 22 22 0 00-22-22zm0 10a12 12 0 11-12 12 12 12 0 0112-12z" fill="#6ae1ff" fill-opacity=".7"/>
+  </g>
+  <circle cx="80" cy="150" r="6" fill="#ff6b6b" fill-opacity=".8"/>
+  <circle cx="140" cy="120" r="5" fill="#6ae1ff" fill-opacity=".9"/>
+  <circle cx="210" cy="160" r="4" fill="#8b5cf6" fill-opacity=".9"/>
+</svg>

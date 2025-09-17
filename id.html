@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guardian Trail — Digital Tourist ID</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="theme-dark">
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="./"><span class="logo">🛡️</span> Guardian Trail</a>
+    <nav>
+      <a href="index.html#features">Features</a>
+      <a class="active" href="id.html">Digital ID</a>
+      <a href="app.html">Tourist App</a>
+      <a href="dashboard.html">Dashboard</a>
+      <select id="langSelect" aria-label="Language"></select>
+    </nav>
+  </div>
+</header>
+
+<main class="container narrow">
+  <h1>Digital Tourist ID</h1>
+  <p>Generate a verifiable, time-bound digital ID. Demo includes a QR and a zero-knowledge style age proof.</p>
+
+  <form id="idForm" class="form-card">
+    <div class="grid-2">
+      <label>Full Name<input required name="name" placeholder="e.g., Aditi Verma"></label>
+      <label>Passport / Aadhaar<input required name="kyc" placeholder="KYC Number"></label>
+      <label>Nationality<input required name="nation" placeholder="e.g., IN"></label>
+      <label>Phone<input required name="phone" type="tel" placeholder="+91 98765 43210"></label>
+      <label>Trip Start<input required name="start" type="date"></label>
+      <label>Trip End<input required name="end" type="date"></label>
+      <label>Emergency Contact<input required name="emergency" placeholder="Name + Phone"></label>
+      <label>Age<input required name="age" type="number" min="1" max="120"></label>
+    </div>
+    <label>Itinerary<textarea name="itinerary" rows="3" placeholder="Shillong → Cherrapunji → Mawlynnong"></textarea></label>
+    <div class="actions">
+      <button class="btn btn-primary" type="submit">Generate ID</button>
+      <button class="btn btn-ghost" type="button" id="btnProof18">Prove: Age ≥ 18</button>
+    </div>
+  </form>
+
+  <div id="idOutput" class="output-grid hidden">
+    <div class="id-card glass-card">
+      <h3>Guardian Trail — Tourist DID</h3>
+      <div class="id-fields">
+        <div><strong>Name:</strong> <span id="outName"></span></div>
+        <div><strong>Nationality:</strong> <span id="outNation"></span></div>
+        <div><strong>Trip:</strong> <span id="outTrip"></span></div>
+        <div><strong>Emergency:</strong> <span id="outEmergency"></span></div>
+        <div><strong>DID:</strong> <span id="outDid"></span></div>
+        <div><strong>Valid:</strong> <span id="outValid"></span></div>
+      </div>
+    </div>
+    <div class="qr-card glass-card">
+      <div id="qrcode"></div>
+      <small>Scan to verify DID</small>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container subfooter">
+    <span>© <span id="year"></span> Guardian Trail</span>
+    <span>Privacy-first, tamper-proof IDs</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/id.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

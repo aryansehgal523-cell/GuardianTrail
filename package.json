@@ -1,0 +1,13 @@
+{
+  "name": "guardian-trail",
+  "version": "0.1.0",
+  "description": "Guardian Trail — Smart Tourist Safety demo (AI, Geo-fencing, DID)",
+  "private": true,
+  "scripts": {
+    "start": "serve -p 5173",
+    "start:win": "npx serve -p 5173"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}

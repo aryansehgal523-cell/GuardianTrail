@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 480" role="img" aria-label="Phone with digital ID">
+  <defs>
+    <linearGradient id="p1" x1="0" x2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="8" width="208" height="464" rx="28" fill="url(#p1)" stroke="#2b385f"/>
+  <rect x="44" y="60" width="152" height="320" rx="18" fill="#0b1224"/>
+  <rect x="84" y="26" width="72" height="10" rx="5" fill="#050814"/>
+  <rect x="56" y="82" width="128" height="60" rx="10" fill="#0f1d3a" stroke="#6ae1ff" stroke-opacity=".4"/>
+  <rect x="56" y="160" width="128" height="20" rx="6" fill="#0f1d3a"/>
+  <rect x="56" y="186" width="128" height="20" rx="6" fill="#0f1d3a"/>
+  <rect x="56" y="212" width="128" height="20" rx="6" fill="#0f1d3a"/>
+  <rect x="56" y="238" width="128" height="20" rx="6" fill="#0f1d3a"/>
+  <rect x="56" y="264" width="128" height="20" rx="6" fill="#0f1d3a"/>
+  <rect x="56" y="290" width="128" height="20" rx="6" fill="#0f1d3a"/>
+  <rect x="90" y="410" width="60" height="10" rx="5" fill="#0f1d3a"/>
+</svg>

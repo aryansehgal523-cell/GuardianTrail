@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guardian Trail — Smart Tourist Safety</title>
+  <meta name="description" content="Guardian Trail: AI, Geo-fencing, and Blockchain-based Digital ID for smart tourist safety and incident response." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' font-size='48'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+</head>
+<body class="theme-dark">
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="./"><span class="logo">🛡️</span> Guardian Trail</a>
+      <nav>
+        <a href="index.html#features">Features</a>
+        <a href="id.html">Digital ID</a>
+        <a href="app.html">Tourist App</a>
+        <a href="dashboard.html">Authority Dashboard</a>
+        <select id="langSelect" aria-label="Language"></select>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-wrap">
+        <div class="hero-copy">
+          <h1 data-i18n="hero_title">Smart Tourist Safety & Incident Response</h1>
+          <p data-i18n="hero_sub">AI geofencing, blockchain ID, predictive alerts — safer journeys, smarter cities.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="id.html" data-i18n="cta_id">Get Digital ID</a>
+            <a class="btn btn-ghost" href="app.html" data-i18n="cta_app">Open Tourist App</a>
+          </div>
+          <ul class="hero-badges">
+            <li>🔐 ZKP Privacy</li>
+            <li>🗺️ Geo-fenced Alerts</li>
+            <li>🤖 AI Safety Score</li>
+            <li>📊 Live Heatmaps</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <img class="illus hero-illus" src="assets/img/shield-map.svg" alt="Shielded smart map visualization"/>
+          <div class="orbit"><div class="planet"></div></div>
+        </div>
+      </div>
+      <div class="scroll-indicator">Scroll</div>
+    </section>
+
+    <section id="features" class="features container">
+      <h2 data-i18n="features_title">Why Guardian Trail</h2>
+      <div class="grid-3">
+        <div class="card hover-rise">
+          <h3>Blockchain Digital ID</h3>
+          <p>Issue time-bound tourist IDs with KYC, itinerary, and emergency contacts — tamper-proof on-chain.</p>
+        </div>
+        <div class="card hover-rise">
+          <h3>Geo-fenced Safety</h3>
+          <p>Automatic alerts on entry to high-risk zones with safe reroutes and local advisories.</p>
+        </div>
+        <div class="card hover-rise">
+          <h3>AI Anomaly Detection</h3>
+          <p>Detect drop-offs, inactivity, and deviation from plans. Proactive safety recommendations.</p>
+        </div>
+        <div class="card hover-rise">
+          <h3>Community Safety Map</h3>
+          <p>Tourists and locals drop safety pins. AI verifies via clustering to prevent spam.</p>
+        </div>
+        <div class="card hover-rise">
+          <h3>Multimodal SOS</h3>
+          <p>Panic button, voice/SMS keywords, or wearable gestures. Shares live location.</p>
+        </div>
+        <div class="card hover-rise">
+          <h3>Secure & Compliant</h3>
+          <p>End-to-end encryption with privacy-by-design, ZKP proofs, and data minimization.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="split container">
+      <div class="split-copy">
+        <h2>Built for Tourists and Authorities</h2>
+        <p>One platform, two experiences: a friendly companion app for travellers and a powerful command dashboard for police and tourism departments.</p>
+        <ul class="checks">
+          <li>Digital ID & QR verification</li>
+          <li>Live clusters and heatmaps</li>
+          <li>AI patrol route suggestions</li>
+          <li>Automated e-FIR for missing cases</li>
+        </ul>
+      </div>
+      <div class="split-visual">
+        <img class="illus phone-illus hover-float" src="assets/img/phone-id.svg" alt="Phone showing Digital ID"/>
+        <img class="illus concept-illus hidden" id="conceptIllus" loading="lazy" alt="Guardian Trail user profile concept"/>
+        <img class="illus chart-illus shimmer" src="assets/img/heatmap-dashboard.svg" alt="Dashboard heatmap and chart"/>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-band-wrap">
+        <h3>Ready to explore safely?</h3>
+        <a class="btn btn-primary" href="app.html">Launch Tourist App</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand small"><span class="logo">🛡️</span> Guardian Trail</div>
+        <p>Safeture for the real world — AI + Blockchain + Geo-fencing.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="id.html">Digital ID</a></li>
+          <li><a href="app.html">Tourist App</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container subfooter">
+      <span>© <span id="year"></span> Guardian Trail</span>
+      <span>Made with ❤️ for safer journeys</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    (function(){
+      const el = document.getElementById('conceptIllus');
+      if(!el) return;
+      const candidates = [
+        'assets/img/guardian-trail-concept.jpg',
+        'assets/img/guardian-trail-concept.png',
+        'assets/img/guardian-trail-concept.webp'
+      ];
+      function tryLoad(srcs){
+        if(!srcs.length) return;
+        const src = srcs[0];
+        const img = new Image();
+        img.onload = ()=>{ el.src = src; el.classList.remove('hidden'); };
+        img.onerror = ()=> tryLoad(srcs.slice(1));
+        img.src = src;
+      }
+      tryLoad(candidates);
+    })();
+  </script>
+</body>
+</html>
